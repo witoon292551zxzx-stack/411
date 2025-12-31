@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>หน้าแรก</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+    }
+    /* รูปเต็มจอ */
+    img {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1; /* ส่งรูปไปอยู่ด้านหลัง */
+    }
+    /* ปุ่มเริ่มตรงกลาง */
+    button {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      padding: 20px 40px;
+      font-size: 22px;
+      background-color: rgba(0, 128, 0, 0.8);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    button:hover {
+      background-color: rgba(0, 100, 0, 0.9);
+      transform: translate(-50%, -50%) scale(1.1);
+      box-shadow: 0 0 20px rgba(0,255,0,0.7);
+    }
+  </style>
+</head>
+<body>
+  <!-- รูปภาพเต็มจอ -->
+  <img src="1.jpg" alt="รูปภาพ">
+
+  <!-- ปุ่มเริ่ม -->
+  <button onclick="goNext()">เริ่ม</button>
+
+  <script>
+    function goNext() {
+      window.location.href = "next.html";
+    }
+  </script>
+</body>
+</html>
